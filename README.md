@@ -2,7 +2,7 @@
 
 AI/ML engineer building practical systems with machine learning, cloud infrastructure, and developer-focused AI.
 
-I build products that turn applied AI into useful workflows: fraud detection, personal finance, and knowledge retrieval. My work spans Python, AWS, PyTorch, React, Next.js, Node.js, PostgreSQL, and Docker.
+I build products that turn applied AI into useful workflows: fraud detection, personal finance, and knowledge retrieval. My work spans Python, AWS, PyTorch, React, Next.js, Node.js, PostgreSQL, linux and Docker.
 
 ## Selected projects
 
